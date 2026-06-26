@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": ["ProfessionalService", "LocalBusiness"],
+  "name": "Example Visibility Agency",
+  "url": "https://www.example.com/",
+  "image": "https://www.example.com/og-image.jpg",
+  "description": "Example agency description that matches visible page copy.",
+  "telephone": "+1-555-0100",
+  "email": "hello@example.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Austin",
+    "addressRegion": "TX",
+    "addressCountry": "US"
+  },
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Austin"
+    },
+    {
+      "@type": "Country",
+      "name": "United States"
+    }
+  ],
+  "knowsAbout": [
+    "Search Engine Optimization",
+    "Technical SEO",
+    "Local SEO",
+    "Answer Engine Optimization"
+  ],
+  "sameAs": [
+    "https://www.linkedin.com/company/example-controlled-profile"
+  ]
+}

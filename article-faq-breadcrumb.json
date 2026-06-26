@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.example.com/insights/example-guide",
+      "headline": "Example Guide Headline",
+      "description": "A concise description that matches the visible article summary.",
+      "datePublished": "2026-01-01",
+      "dateModified": "2026-01-01",
+      "author": {
+        "@type": "Person",
+        "name": "Example Author",
+        "url": "https://www.example.com/about"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Example Visibility Agency",
+        "url": "https://www.example.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.example.com/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What should schema describe?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Schema should describe visible page content, not claims that are absent from the page."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.example.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Insights",
+          "item": "https://www.example.com/insights"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Example Guide",
+          "item": "https://www.example.com/insights/example-guide"
+        }
+      ]
+    }
+  ]
+}
