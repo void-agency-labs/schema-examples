@@ -1,6 +1,6 @@
-# Gold Spike AI structured data examples
+# Structured data examples from Gold Spike
 
-[Gold Spike AI](https://goldspike.us/) maintains these JSON-LD examples for a service business and an article. The business, URLs and people are fictional. Replace the sample facts and omit fields you cannot verify.
+[Gold Spike](https://goldspike.us/) maintains these JSON-LD examples for a service business and an article. The business, URLs and people are fictional. Replace the sample facts and omit fields you cannot verify.
 
 ## Examples
 
