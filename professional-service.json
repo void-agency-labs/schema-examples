@@ -1,6 +1,6 @@
 {
   "@context": "https://schema.org",
-  "@type": ["ProfessionalService", "LocalBusiness"],
+  "@type": "Organization",
   "name": "Example Visibility Agency",
   "url": "https://www.example.com/",
   "image": "https://www.example.com/og-image.jpg",
@@ -28,8 +28,5 @@
     "Technical SEO",
     "Local SEO",
     "Answer Engine Optimization"
-  ],
-  "sameAs": [
-    "https://www.linkedin.com/company/example-controlled-profile"
   ]
 }
